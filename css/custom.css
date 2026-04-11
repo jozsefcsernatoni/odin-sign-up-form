@@ -1,0 +1,130 @@
+@font-face {
+    font-family: Norse;
+    src: url('Norse-Bold.woff2') format('woff2'),
+        url('Norse-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+body{
+    padding: 0px;
+    margin: 0px;
+}
+
+
+.container{
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    background-color: rgba(228, 213, 213, 0.1);
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    height: 100vh;
+    background-image: url("../img/background_left.jpg");
+
+}
+.credit{
+    margin-top: 97%;
+    text-align: center;
+    color: white;
+}
+.credit>a{
+    color: white;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 100px 0px;
+}
+
+.logo{
+    margin-top: 30%;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0,0,0,0.5);
+    flex-basis: 100px;
+}
+.logo>img{
+    height: 100px;
+    width: auto;
+}
+
+
+.logo>p {
+  font-family: Norse,serif;
+  font-size: 80px;
+  color: white;
+}
+.right>p, legend{
+    font-size: 25px;
+    font-weight: 900;
+
+}
+
+legend, .formbottom{
+    margin: 10px 50px;
+}
+
+.right>p{
+    margin: 10px 300px 40px 50px;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 100%;
+}
+
+.formcontent{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+.item{
+    display: flex;
+    flex-direction: column;
+    margin: 10px 50px;
+    flex-basis: 175px;
+    width:175px;
+}
+button{
+    background-color: #596D48;
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 10px;
+    width: 175px;
+    border: none;
+}
+input{
+    border-radius: 5px;
+    border: 2px solid #E5E7EB;
+}
+input:focus {
+  border: 2px solid lightblue;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  outline: none;
+}
+input[type="password"]:invalid{
+    border: 2px solid red;
+}
+.formbottom>p>a{
+    text-decoration: none;
+    color:#596D48;
+    font-weight: 600;
+}
+.items{
+    width: 60%;
+    display: flex;
+    flex-wrap: wrap;
+}
